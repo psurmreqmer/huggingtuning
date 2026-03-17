@@ -1,0 +1,6 @@
+torch
+lightning
+pandas
+transformers
+torchmetrics
+datasets
